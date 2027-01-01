@@ -11,7 +11,7 @@ const FRAME = 1000 / 60;   // speeds are written per frame of a 60 Hz screen
 // The sunset photo is 4032 x 3024 and its waterline is 74% of the way down. The photo fills the first
 // screen and is cropped around its middle, so where the waterline lands depends on the screen's shape.
 const PHOTO = { width: 4032, height: 3024, waterline: 0.742 };
-const FISH_PER_SCREEN = 26;
+const FISH_PER_SCREEN = 26;   // on a screen 1300 wide or more
 
 function horizon() {
     const scale = Math.max(window.innerWidth / PHOTO.width, window.innerHeight / PHOTO.height);
@@ -71,7 +71,10 @@ class SimpleParticles {
             // on the still sunset they start at the photo's waterline
             this.top = this.options.dive ? window.innerHeight : horizon();
             this.bottom = this.options.dive ? document.documentElement.scrollHeight : window.innerHeight;
-            this.wanted = Math.max(8, Math.round(FISH_PER_SCREEN * (this.bottom - this.top) / window.innerHeight));
+            // fewer on a narrow screen, so a phone is not crowded
+            const screens = (this.bottom - this.top) / window.innerHeight;
+            const narrow = Math.min(1, window.innerWidth / 1300);
+            this.wanted = Math.max(8, Math.round(FISH_PER_SCREEN * screens * narrow));
         } else {
             this.wanted = this.options.particleCount;
         }
@@ -222,8 +225,9 @@ class SimpleParticles {
             hit.counted = true;
             counted++;
             box.hidden = false;
-            box.innerHTML = 'You counted ' + counted + ' fish. 13,000 volunteers did 400,000 classifications. ' +
-                '<a href="https://www.zooniverse.org/projects/victorav/spyfish-aotearoa" target="_blank" rel="noopener">Count real ones</a>';
+            box.innerHTML = 'You counted ' + counted + ' fish. You could count real ones: ' +
+                '<a href="https://www.zooniverse.org/projects/victorav/spyfish-aotearoa" target="_blank" rel="noopener">join us at Zooniverse</a>, ' +
+                'where 13,000 citizen scientists did more than 400,000 contributions.';
         });
     }
 

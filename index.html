@@ -38,7 +38,13 @@
 
     <header class="topnav">
         <a href="#hero" class="topnav-name">Kalindi Fonda</a>
-        <nav aria-label="Main navigation">
+        <!-- phones only: a way to the newsletter form at the end of the page, and the menu button -->
+        <div class="topnav-phone">
+            <a href="#newsletter" class="nav-subscribe">Subscribe</a>
+            <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><i
+                    class="fa-solid fa-bars" aria-hidden="true"></i></button>
+        </div>
+        <nav id="mainnav" aria-label="Main navigation">
             <a href="#working-on">working on</a>
             <a href="#services">services</a>
             <a href="#worked-with">worked with</a>
@@ -87,9 +93,8 @@
                     The pipeline works and DOC uses it; we're now making it robust and scientifically solid enough
                     to run across the whole archive.</p>
                 <ul class="stats" aria-label="Spyfish Aotearoa in numbers">
-                    <li><strong>60 → 15 min</strong> expert time per deployment</li>
-                    <li><strong>~3,000</strong> old deployments in one database</li>
                     <li><strong>40+</strong> marine protected areas</li>
+                    <li><strong>~3,000</strong> new and legacy deployments</li>
                     <li><strong>400,000</strong> classifications by 13,000 volunteers</li>
                 </ul>
                 <p class="card-links"><a
@@ -223,10 +228,10 @@
                     call</a>
             </div>
         </section>
-        <p class="rest">The rest of me lives at <a href="http://kalindi.is">kalindi.is</a></p>
     </main>
 
-    <footer>
+    <!-- on a wide screen this is a bar fixed to the bottom; on a phone it is the end of the page -->
+    <footer id="newsletter">
         <div class="footer-line">
             <span>Newsletter: nature, tech and stories. <a href="https://kalindi.is/caring_about/privacy">privacy</a></span>
             <form class="nl" action="https://app.kit.com/forms/10415066/subscriptions" method="post">
@@ -238,6 +243,7 @@
             </form>
         </div>
     </footer>
+    <p class="rest">The rest of me lives at <a href="http://kalindi.is">kalindi.is</a></p>
     <script>
               // newsletter: posts to Kit without leaving the page; the tag says where the sign-up came from
               // (?source=speaking on the address wins over the page's own tag)
@@ -303,6 +309,21 @@
                 fish.classList.add('gone');
                 fish.classList.remove('away');
                 comeBack('gone', 2500);
+            });
+        })();
+    </script>
+    <script>
+        // phones: the menu button opens and closes the list of sections
+        (function () {
+            var bar = document.querySelector('.topnav');
+            var button = bar.querySelector('.nav-toggle');
+            function set(open) {
+                bar.classList.toggle('open', open);
+                button.setAttribute('aria-expanded', open);
+            }
+            button.addEventListener('click', function () { set(!bar.classList.contains('open')); });
+            bar.querySelectorAll('nav a, .nav-subscribe').forEach(function (a) {
+                a.addEventListener('click', function () { set(false); });
             });
         })();
     </script>

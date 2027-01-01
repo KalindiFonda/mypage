@@ -80,8 +80,10 @@ body.diving {
     z-index: 11;
     font-size: 13px;
     padding: 6px 12px;
-    border-radius: 999px;
-    background: rgba(0, 0, 0, 0.7);
+    border-radius: 16px;
+    max-width: min(560px, calc(100vw - 28px));
+    line-height: 1.45;
+    background: rgba(0, 0, 0, 0.8);
 }
 
 #fish-count a {
@@ -128,6 +130,37 @@ body.diving {
     text-decoration: none;
 }
 
+/* Subscribe and the menu button: phones only, see "Narrow screens" */
+.topnav-phone {
+    display: none;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-subscribe {
+    background: var(--text-white);
+    color: var(--brand-color);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 5px 14px;
+    border-radius: 25px;
+}
+
+.nav-subscribe:hover {
+    background: var(--brand-color);
+    color: var(--text-white);
+    text-decoration: none;
+}
+
+.nav-toggle {
+    background: none;
+    border: 0;
+    padding: 4px;
+    color: var(--text-white);
+    font-size: 20px;
+    cursor: pointer;
+}
+
 .topnav nav {
     display: flex;
     flex-wrap: wrap;
@@ -155,7 +188,7 @@ main {
     z-index: 1;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 0 5vw 110px;
+    padding: 0 5vw 1px;
 }
 
 section {
@@ -487,6 +520,8 @@ blockquote cite {
 /* ---- The last line of the page ---- */
 
 .rest {
+    position: relative;
+    z-index: 1;
     text-align: center;
     margin: 12vh 0 0;
     padding-bottom: 90px;
@@ -611,33 +646,87 @@ footer {
 
 @media (max-width: 700px) {
     section {
-        scroll-margin-top: 120px;
+        scroll-margin-top: 70px;
     }
 
-    /* the newsletter bar stays small: one line of label, then email and button, no name box */
+    /* top bar: name on the left, Subscribe and the menu button on the right, the sections folded away */
+    .topnav-phone {
+        display: flex;
+    }
+
+    .topnav nav {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        gap: 4px;
+        padding: 6px 0;
+    }
+
+    .topnav.open nav {
+        display: flex;
+    }
+
+    .topnav nav {
+        align-items: flex-end;
+    }
+
+    .topnav nav a {
+        font-size: 16px;
+        padding: 8px 0;
+    }
+
+    /* logos, names and quotes sit in the middle */
+    .logos {
+        justify-content: center;
+    }
+
+    #worked-with .org-list,
+    .quote-grid {
+        text-align: center;
+    }
+
+    .stats,
+    #contact .contact-buttons {
+        justify-content: center;
+    }
+
+    /* no newsletter bar down here on a phone, so the fish count sits lower */
+    #fish-count {
+        bottom: 14px;
+    }
+
+    /* the newsletter is no bar here: it is the end of the page, before the last line */
+    footer {
+        position: relative;
+        z-index: 1;
+        scroll-margin-top: 70px;
+        margin: 8vh 5vw 0;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--panel-bg);
+        text-align: left;
+    }
+
     .footer-line {
-        gap: 6px 10px;
-        font-size: 13px;
+        justify-content: flex-start;
     }
 
-    .nl {
-        flex-wrap: nowrap;
-        gap: 8px;
+    .nl,
+    .nl input,
+    .nl input[type="email"] {
         width: 100%;
     }
 
-    .nl input[type="text"] {
-        display: none;
+    .nl input,
+    .nl button {
+        font-size: 16px;
+        padding: 9px 16px;
     }
 
-    .nl input[type="email"] {
-        flex: 1;
-        width: auto;
-        min-width: 0;
-    }
-
-    .topnav {
-        justify-content: center;
+    .rest {
+        margin-top: 6vh;
+        padding-bottom: 40px;
     }
 }
 
