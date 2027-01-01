@@ -4,318 +4,309 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Kalindi Fonda - Personal Page - Offers and Asks</title>
+    <title>Kalindi Fonda: Machine Learning for Conservation</title>
     <meta name="description"
-        content="Kalindi Fonda - Tech for Nature, Data, Software, Machine Learning and AI, Online Education, Mentorship, Career, Underwater rugby">
+        content="Kalindi Fonda builds tools for wildlife research, most of them under water, and communities of people who want to work on nature together. AI lead on Spyfish Aotearoa, founder of Nature Venture.">
     <meta name="keywords"
-        content="Kalindi Fonda, nature tech, data, machine learning, ai, software, online education, career mentorship, underwater rugby">
+        content="Kalindi Fonda, conservation machine learning, tech for nature, Spyfish Aotearoa, Nature Venture, speaker, workshops, marine conservation AI">
 
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Kalindi Fonda - Personal Page - Offers and Asks">
+    <meta property="og:title" content="Kalindi Fonda: Machine Learning for Conservation">
     <meta property="og:description"
-        content="Tech for Nature, Data, Software, Machine Learning and AI, Online Education, Mentorship, Career, Underwater rugby">
+        content="I build tools for wildlife research, most of them under water, and communities of people who want to work on nature together.">
     <meta property="og:url" content="https://kalindifonda.com">
     <meta property="og:image" content="https://kalindifonda.com/sunset.jpg">
-    <meta property="og:image:alt" content="Kalindi Fonda - Tech for Nature professional">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kalindi Fonda: machine learning for conservation">
 
     <!-- Favicon - Sailboat emoji -->
     <link rel="icon"
         href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛵</text></svg>">
 
-    <!-- Preload critical resources -->
-    <link rel="preload" href="https://fonts.googleapis.com/css?family=Comfortaa:700&display=swap" as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style"
+    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-        crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'">
-    <link rel="preload" href="sunset.jpg" as="image">
-
-    <!-- Fallback for browsers that don't support preload -->
-    <noscript>
-        <link href="https://fonts.googleapis.com/css?family=Comfortaa:700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-            integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-            crossorigin="anonymous">
-    </noscript>
-
+        crossorigin="anonymous">
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <div id="loading">
-        <div id="spinner"></div>
-    </div>
-
-    <!-- Particle system -->
+    <!-- The fish are drawn in here (particles.js) -->
     <div id="simple-particles"></div>
 
-    <div id="box">
-        <div class="loading-overlay animated fadeOut" style="animation-delay:1.8s;"></div>
-    </div>
-    <!-- Skip to main content for accessibility -->
-    <a href="#middle" class="skip-link">Skip to main content</a>
+    <a href="#hero" class="skip-link">Skip to main content</a>
 
-    <!-- Navigation buttons -->
-    <nav aria-label="Main navigation">
-        <button id="left" data-section="left" class="nav-button animated fadeIn" aria-label="Open left section"
-            type="button">offers</button>
-        <button id="right" data-section="right" class="nav-button animated fadeIn" aria-label="Open right section"
-            type="button">asks</button>
-        <button id="bottom" data-section="bottom" class="nav-button animated fadeIn" aria-label="Open bottom section"
-            type="button">about me</button>
-        <button id="top" data-section="top" class="nav-button animated fadeIn" aria-label="Open top section"
-            type="button">contact</button>
-    </nav>
-    <main id="middle" class="animated slideInDown">
-        <header>
-            <h1>Kalindi Fonda</h1>
-            <h2>offers & asks</h2>
-        </header>
-
-        <!-- Social media links -->
-        <ul class="social-links" aria-label="Social media links">
-            <li class="animated zoomIn" style="animation-delay:1.8s;">
-                <a class="social" href="https://www.linkedin.com/in/kalindifonda/" aria-label="LinkedIn profile"
-                    title="LinkedIn profile">
-                    <i class="fab fa-linkedin" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:2s;">
-                <a class="social" href="https://open.spotify.com/show/6v3XvmfO92OorYvY9flW7u"
-                    aria-label="Nature Venture Adventures podcast" title="Nature Venture Adventures podcast">
-                    <i class="fa-solid fa-podcast" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:2.2s;">
-                <a class="social" href="http://natureventure.org" aria-label="My job - Nature Venture"
-                    title="My job - Nature Venture">
-                    <i class="fa-solid fa-fish" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:2.4s;">
-                <a class="social" href="http://kalindi.is" aria-label="Personal website" title="Personal website">
-                    <i class="fa-solid fa-house" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:2.6s;">
-                <a class="social" href="http://kalindi.is/careering" aria-label="Resume" title="Resume">
-                    <i class="fas fa-address-card" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:2.8s;">
-                <a class="social" href="https://medium.com/@Kalindi" aria-label="Medium blog" title="Medium blog">
-                    <i class="fab fa-medium" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:3s;">
-                <a class="social" href="https://instagram.com/kalindifonda/" aria-label="Instagram profile"
-                    title="Instagram profile">
-                    <i class="fab fa-instagram" aria-hidden="true"></i>
-                </a>
-            </li>
-            <li class="animated zoomIn" style="animation-delay:3.2s;">
-                <a class="social" href="https://github.com/KalindiFonda/" aria-label="GitHub profile"
-                    title="GitHub profile">
-                    <i class="fab fa-github" aria-hidden="true"></i>
-                </a>
-            </li>
-        </ul>
-
-        <!-- Mobile navigation menu -->
-        <nav id="mobile-menu" class="mobile-nav" aria-label="Mobile navigation">
-            <a href="#offers" data-section="left" class="mobile-nav-link">offers</a>
-            <a href="#asks" data-section="right" class="mobile-nav-link">asks</a>
-            <a href="#about" data-section="bottom" class="mobile-nav-link">about</a>
-            <a href="#contact" data-section="top" class="mobile-nav-link">contact</a>
+    <header class="topnav">
+        <a href="#hero" class="topnav-name">Kalindi Fonda</a>
+        <nav aria-label="Main navigation">
+            <a href="#working-on">working on</a>
+            <a href="#services">services</a>
+            <a href="#worked-with">worked with</a>
+            <a href="#speaking">speaking</a>
+            <a href="#contact">contact</a>
         </nav>
+    </header>
 
-    </main>
-
-    <div id="left_container" class="container">
-        <div class="section-header">
-            <button data-close="left" class="close-btn" aria-label="Close left section" type="button">
-                <i class="fas fa-angle-left" aria-hidden="true"></i>
-            </button>
-            <nav class="section-navbar">
-                <a href="#" data-section="home" class="nav-link">home</a>
-                <a href="#offers" data-section="left" class="nav-link">offers</a>
-                <a href="#asks" data-section="right" class="nav-link">asks</a>
-                <a href="#about" data-section="bottom" class="nav-link">about</a>
-                <a href="#contact" data-section="top" class="nav-link">contact</a>
-            </nav>
-        </div>
-        <h1 id="offers">What I can help with</h1>
-        <section>
-            <p><span class="topic"><i class="fas fa-leaf"></i> Tech for nature</span> — I am working in
-                tech for nature! Check <a href="https://natureventure.org"> Nature Venture</a> and especially the <a
-                    href="https://natureventure.org/learn"> learn</a> section to learn more about what I am up to.
-                Happy to share about what I know about the climate or general for good space too. I can help connect or
-                at least direct to organizations of interest.</p>
-
-            <p><span class="topic"><i class="fas fa-microphone"></i> Public speaking and workshops</span>
-                — Happy to offer and organize talks,
-                workshops and panels especially on the above topics (tech for good, nature, work as opportunity), but
-                also AI, ed-tech, career, women in tech, D&I. I love doing fun and interactive workshops, on topics that
-                might not sounds like it, such as how to do presentations.</p>
-
-            <p><span class="topic"><i class="fas fa-code"></i> Software, data and AI</span> — Do you need
-                some software, analysis or tool to help
-                you with your (nature) project. Reach out!</p>
-
-            <p><span class="topic"><i class="fas fa-rocket"></i> Entrepreneurship</span> — I am happy to
-                to mentor/advise on starting new ventures and to share my experience with setting up a startup
-                (with some friends) and a little company (by myself). Along with what I know about incubators,
-                accelerators, building things and opportunities. Also I love giving user feedback!</p>
-
-            <p><span class="topic"><i class="fas fa-graduation-cap"></i> Ed tech</span> — I've been in the
-                ed tech space for over a decade, mostly in the programming, data and AI space. Shout out if you want
-                advice
-                on how to get started, how to keep going or tutoring. I also worked a lot with communities, and groups
-                of people studying.</p>
-
-            <p><span class="topic"><i class="fas fa-briefcase"></i> Career</span> — I worked in places big
-                and small, happy to help with career advice, mock interviews, mentorship.</p>
-
-            <p><span class="topic"><i class="fas fa-film"></i> Film</span> — I worked in Film a bit too, happy
-                to help film, interview, provide feedback on any scripts or stories.</p>
-
-            <p><span class="topic"><i class="fas fa-swimmer"></i> Underwater rugby</span> — Come
-                along and see you underwater!</p>
-
-            <p><span class="topic"><i class="fas fa-plus-circle"></i> If what you need is not listed
-                    here, shout out.</span></p>
-
-        </section>
-    </div>
-    <div id="right_container" class="container">
-        <div class="section-header">
-            <button data-close="right" class="close-btn" aria-label="Close right section" type="button">
-                <i class="fas fa-angle-right" aria-hidden="true"></i>
-            </button>
-            <nav class="section-navbar">
-                <a href="#" data-section="home" class="nav-link">home</a>
-                <a href="#offers" data-section="left" class="nav-link">offers</a>
-                <a href="#asks" data-section="right" class="nav-link">asks</a>
-                <a href="#about" data-section="bottom" class="nav-link">about</a>
-                <a href="#contact" data-section="top" class="nav-link">contact</a>
-            </nav>
-        </div>
-
-        <h1 id="asks">What I am looking for</h1>
-
-        <section>
-            <p><span class="topic"><i class="fas fa-leaf"></i> Tech for nature</span> — Projects
-                and adventures in the tech for nature space. Data, software, ml, especially short term, but long term
-                too. And connections and chats with people who are active in the field. Love to get inspired.</p>
-
-            <p><span class="topic"><i class="fas fa-microphone"></i> Public speaking engagements</span> — Looking for
-                talks, workshops, events, panels especially at conferences and company events, on topics such as tech
-                for nature and doing
-                good, but also building your career, women in tech...</p>
-
-            <p><span class="topic"><i class="fas fa-user-tie"></i> Leadership mentorship (especially technical)</span> —
-                I am looking for people who are eager to share their experiences and help me grow.</p>
-
-            <p><span class="topic"><i class="fas fa-users"></i> People to work with</span> — I am
-                building Nature Venture, and would love to get more people on board, initially a few hours per
-                week/month.</p>
-
-            <p><span class="topic"><i class="fas fa-comments"></i> Feedback, always and forever</span></p>
-
-            <p><span class="topic"><i class="fas fa-share-alt"></i> And if you have anything to share
-                    please do</span></p>
-
-        </section>
-    </div>
-    <div id="top_container" class="container">
-        <div class="section-header">
-            <button data-close="top" class="close-btn" aria-label="Close top section" type="button">
-                <i class="fas fa-angle-up" aria-hidden="true"></i>
-            </button>
-            <nav class="section-navbar">
-                <a href="#" data-section="home" class="nav-link">home</a>
-                <a href="#offers" data-section="left" class="nav-link">offers</a>
-                <a href="#asks" data-section="right" class="nav-link">asks</a>
-                <a href="#about" data-section="bottom" class="nav-link">about</a>
-                <a href="#contact" data-section="top" class="nav-link">contact</a>
-            </nav>
-        </div>
-        <h1 id="contact">Let's connect</h1>
-        <section>
-            <!-- Inline contact buttons -->
-            <div class="inline-contact-buttons">
-                <a href="http://kalindi.is/reading_your_emails" class="inline-btn animated fadeIn"
-                    aria-label="Send an email">
-                    <i class="fas fa-envelope" aria-hidden="true"></i>&nbsp;Write to me
-                </a>
-                <a href="https://calendly.com/kalindifonda" class="inline-btn animated fadeIn"
-                    aria-label="Book a meeting">
-                    <i class="fas fa-calendar" aria-hidden="true"></i>&nbsp;Book a meeting
-                </a>
+    <main>
+        <!-- 1 · Hero -->
+        <section id="hero">
+            <img class="hero-photo" src="photos/spyfish-talk-crop.jpg" alt="Kalindi on stage next to a slide that says: What is Spyfish Aotearoa?">
+            <div class="hero-text">
+                <i class="fa-solid fa-fish hero-icon" aria-hidden="true"></i>
+                <h1 class="hook">I build tools for wildlife research, most of them under water, and communities of
+                    people who want to work on nature together.</h1>
+                <p class="facts">I lead the AI work on <a href="#working-on">Spyfish Aotearoa</a> with Wildlife.ai and
+                    New Zealand's Department of Conservation, building the pipeline that takes underwater footage
+                    through ML, citizen science and expert review, and puts biodiversity data on a dashboard.</p>
+                <p class="facts">I also run <a href="https://natureventure.org">Nature Venture</a> and co-started
+                    <a href="https://snout.games">Snout</a>.</p>
+                <p class="facts">Before that: software at Google, and a decade in online education.</p>
+                <div class="contact-buttons">
+                    <a href="#contact" class="contact-btn">Get in touch</a>
+                    <a href="https://calendar.app.google/ZrFRAbAJTSUrh2c59" class="contact-btn">Book a call</a>
+                    <a class="social" href="https://www.linkedin.com/in/kalindifonda/" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a class="social" href="https://github.com/KalindiFonda/" aria-label="GitHub"><i
+                            class="fab fa-github" aria-hidden="true"></i></a>
+                    <a class="social" href="http://kalindi.is" aria-label="Personal website"><i
+                            class="fa-solid fa-house" aria-hidden="true"></i></a>
+                </div>
             </div>
         </section>
-    </div>
-    <div id="bottom_container" class="container">
-        <div class="section-header">
-            <button data-close="bottom" class="close-btn" aria-label="Close bottom section" type="button">
-                <i class="fas fa-angle-down" aria-hidden="true"></i>
-            </button>
-            <nav class="section-navbar">
-                <a href="#" data-section="home" class="nav-link">home</a>
-                <a href="#offers" data-section="left" class="nav-link">offers</a>
-                <a href="#asks" data-section="right" class="nav-link">asks</a>
-                <a href="#about" data-section="bottom" class="nav-link">about</a>
-                <a href="#contact" data-section="top" class="nav-link">contact</a>
-            </nav>
-        </div>
 
-        <sup>This whole page was last edited in sept 2025, for the most up to date info check the links on the main page
-            above, especially the: <a href="http://natureventure.org" aria-label="My job - Nature Venture">
-                <i class="fa-solid fa-fish" aria-hidden="true"></i> Nature Venture</a> and <a href="http://kalindi.is"
-                aria-label="Personal website"><i class="fa-solid fa-house" aria-hidden="true"></i> personal page</a>
-        </sup>
+        <!-- 2 · What I'm working on -->
+        <section id="working-on">
+            <h2>What I'm working on</h2>
 
-        <h1 id="about">About me</h1>
+            <article class="card">
+                <h3><i class="fa-solid fa-fish" aria-hidden="true"></i> Spyfish Aotearoa</h3>
+                <p>A collaboration between <a href="https://wildlife.ai">Wildlife.ai</a> and New Zealand's Department
+                    of Conservation. We're building a pipeline that turns baited underwater video from marine
+                    reserves into ecological data, combining detection models, citizen science and expert review.
+                    I lead the computer vision and machine learning, along with a good part of the partnerships.
+                    The pipeline works and DOC uses it; we're now making it robust and scientifically solid enough
+                    to run across the whole archive.</p>
+                <ul class="stats" aria-label="Spyfish Aotearoa in numbers">
+                    <li><strong>60 → 15 min</strong> expert time per deployment</li>
+                    <li><strong>~3,000</strong> old deployments in one database</li>
+                    <li><strong>40+</strong> marine protected areas</li>
+                    <li><strong>400,000</strong> classifications by 13,000 volunteers</li>
+                </ul>
+                <p class="card-links"><a
+                        href="https://www.zooniverse.org/projects/victorav/spyfish-aotearoa">Spyfish on
+                        Zooniverse</a> · <a href="https://github.com/wildlifeai/spyfish-aotearoa-toolkit">on
+                        GitHub</a></p>
+            </article>
 
-        <section>
-            <p><span class="topic"><i class="fas fa-bullseye"></i> Mission</span> — I am interested in
-                biodiversity and all the ways technology can be leveraged for good. I grew up by the sea and I want
-                to
-                give back the love that growing up with nature gives. I am looking for software, AI, film and
-                speaking
-                opportunities with driven and caring people and teams for us to learn and grow together and have a
-                positive effect on nature (preferably oceans).</p>
+            <article class="card">
+                <h3><i class="fa-solid fa-seedling" aria-hidden="true"></i> Nature Venture</h3>
+                <p>I founded it with a simple mission: getting people into the field. Tech-for-nature projects,
+                    learning resources, and a growing community of people who want their skills to work for
+                    nature.</p>
+                <p class="card-links"><a href="https://natureventure.org">natureventure.org</a> · <a
+                        href="https://natureventure.org/subscribe">newsletter</a></p>
+            </article>
 
-            <p><span class="topic"><i class="fas fa-wave-square"></i> What am I up to now</span> — I am currently
-                working with Wildlife.ai and the
-                Department of Conservation in New Zealand to automate and streamline marine reserve reporting. I am
-                also
-                building Nature Venture, and sharing what I learn about the tech for nature space.</p>
+            <article class="card">
+                <h3><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Snout</h3>
+                <p>Can games be a way to share nature content? New (AI) tools are making it possible for
+                    scientists, animal lovers, YOU, to build their own games, and Snout is a place to explore them
+                    and share them.</p>
+                <p>Favourite game so far: <a href="https://snout.games/games/camouflage-captcha">Camouflage
+                        CAPTCHA</a>.</p>
+                <p class="card-links"><a href="https://snout.games">snout.games</a></p>
+            </article>
 
-            <p>As part of the sharing goal, I've also done a fair bit of public speaking, at some conferences and
-                events, and
-                I regularly teach and TA the data science and AI curriculum at Le Wagon.</p>
-
-            <p>I still travel, cycle and play underwater rugby.</p>
+            <article class="card">
+                <h3><i class="fa-solid fa-people-group" aria-hidden="true"></i> Sharing &amp; growing the field</h3>
+                <p>Talks, hands-on workshops, vibe-coding parties, a creative residency on Krk, and the
+                    <a href="https://open.spotify.com/show/6v3XvmfO92OorYvY9flW7u">Nature Venture Adventures</a>
+                    podcast.</p>
+                <p class="card-links"><a href="https://kalindi.is/speaking">talks, workshops and panels →</a></p>
+            </article>
         </section>
-    </div>
-    <script src="index.js" defer></script>
-    <script src="particles.js" defer></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css" as="style">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-21PVJSL0EL"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        // gtag('config', 'UA-79514229-3'); // old google analytics
-        gtag('config', 'G-21PVJSL0EL');  
-    </script>
 
-    <!--Thanks to https://imfunniee.github.io for this awesome template-->
+        <!-- 3 · Services -->
+        <section id="services">
+            <h2>What I can do for you</h2>
+
+            <article class="card">
+                <h3><i class="fas fa-code" aria-hidden="true"></i> Conservation ML &amp; data pipelines</h3>
+                <p>From raw footage or field data to something an agency can act on: detection models, data cleaning
+                    and standardisation, citizen-science integration, dashboards. Available for projects or as a
+                    fractional / embedded tech &amp; ML lead.</p>
+            </article>
+
+            <article class="card">
+                <h3><i class="fas fa-microphone" aria-hidden="true"></i> Workshops &amp; speaking</h3>
+                <p>Talks, panels and workshops on tech for nature, ML in conservation and vibe coding. For
+                    engineers, scientists, rangers, students, or all of them in one room.</p>
+            </article>
+
+            <article class="card">
+                <h3><i class="fas fa-stethoscope" aria-hidden="true"></i> Data check-up</h3>
+                <p>Let's look at your data: your footage, spreadsheets and folders, and see what is there to
+                    clean, standardise, automate or leave alone.</p>
+            </article>
+
+            <article class="card">
+                <h3><i class="fas fa-compass" aria-hidden="true"></i> Mentoring &amp; advice</h3>
+                <p>You want to move into tech for nature, or you are starting something small? Careers, first
+                    projects, funding, accelerators: happy to chat.</p>
+            </article>
+
+            <p class="cta-line">Sound like something you need? <a href="#contact">Let's talk</a>.</p>
+        </section>
+
+        <!-- 4 · Who I've worked with: logos, names, talks, quotes in one block -->
+        <section id="worked-with">
+            <h2>Who I've worked with</h2>
+            <div class="logos">
+                <a href="https://wildlife.ai"><img src="logos/wildlifeai.png" alt=""><span>Wildlife.ai</span></a>
+                <a href="https://www.doc.govt.nz"><img src="logos/doc-white.png" alt=""><span>Department of Conservation</span></a>
+                <a href="https://www.lamave.org"><img src="logos/lamave.png" alt=""><span>LAMAVE</span></a>
+                <a href="https://www.sarahrobertsofficial.com"><img src="logos/creature.png" alt=""><span>Creature</span></a>
+                <a href="https://www.lewagon.com"><img src="logos/lewagon.svg" alt=""><span>Le Wagon</span></a>
+                <a href="https://about.google"><img src="logos/google.svg" alt=""><span>Google</span></a>
+                <a href="https://42.fr"><img src="logos/42.svg" alt="" class="invert"><span>42</span></a>
+            </div>
+            <p class="org-list">University of Auckland · Bitfount · Udacity · CodersTrust · Stanford Code in Place · Atlat · University of Gothenburg · Mount Etjo Game
+                Reserve</p>
+            <div class="quote-grid">
+                <blockquote>What a great impact she had on our project. Calming, insightful with a very well
+                    honed approach to steering the team.<cite>project team member, Le Wagon</cite></blockquote>
+                <blockquote>She took any problem as her own, and if we couldn't solve it right away, she would
+                    look into it and write to you at any time.<cite>student, Le Wagon</cite></blockquote>
+                <blockquote>An excellent collaborative project with tangible benefits to all
+                    involved!<cite>audience member, RSE Conference NZ</cite></blockquote>
+            </div>
+        </section>
+
+        <!-- 5 · Speaking & teaching -->
+        <section id="speaking">
+            <h2>Speaking &amp; teaching</h2>
+
+            <h3 class="list-heading">Recent talks</h3>
+            <ul class="talk-list">
+                <li><strong>Spyfish Aotearoa: counting fish with ML, and everything it takes to make that
+                        work</strong> (talk) and <strong>AI for Good / Tech for Nature</strong> (panel, organiser
+                    and moderator), APAN62, Auckland · August 2026</li>
+                <li><strong>Fish, People &amp; Pipelines: turning underwater video into marine biodiversity
+                        data</strong> (talk and poster), Marine Imaging Workshop, Gibraltar · May 2026</li>
+                <li><strong>People &amp; Pipelines: which parts to automate, and where people
+                        matter</strong> (talk), Imageomics, Ohio, US · April 2026</li>
+            </ul>
+            <p class="org-list"><strong>Spoken at:</strong> Imageomics Institute · Marine Imaging Workshop · Wildlabs · International
+                Conservation Technology Conference · Living Data · Blue Earth Summit · Google Developer Groups ·
+                Women Techmakers</p>
+
+            <p class="card-links"><a href="https://kalindi.is/speaking">more talks, workshops and panels →</a></p>
+
+            <p>And a decade of teaching: lectures and TA work on the Data Science &amp; AI curriculum at
+                <a href="https://www.lewagon.com">Le Wagon</a>, Stanford's Code in Place, head of
+                e-learning at CodersTrust, running the month-long Piscine at 42 Silicon Valley, and mentoring at
+                Udacity.</p>
+        </section>
+
+        <!-- 6 · Contact -->
+        <section id="contact">
+            <h2>Get in touch</h2>
+            <p class="section-intro">For projects, talks or workshops, for anything not listed here, or if you know a
+                team sitting on footage or data they can't get through: write to me, I might help or know who
+                can.</p>
+            <div class="contact-buttons">
+                
+                <a href="mailto:kalindi@natureventure.org" class="contact-btn" aria-label="Send an email">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>&nbsp;Write to me</a>
+                <a href="https://calendar.app.google/ZrFRAbAJTSUrh2c59" class="contact-btn"
+                    aria-label="Book a call"><i class="fas fa-calendar" aria-hidden="true"></i>&nbsp;Book a
+                    call</a>
+            </div>
+        </section>
+        <p class="rest">The rest of me lives at <a href="http://kalindi.is">kalindi.is</a></p>
+    </main>
+
+    <footer>
+        <div class="footer-line">
+            <span>Newsletter: nature, tech and stories. <a href="https://kalindi.is/caring_about/privacy">privacy</a></span>
+            <form class="nl" action="https://app.kit.com/forms/10415066/subscriptions" method="post">
+              <input type="text" name="fields[first_name]" placeholder="name" autocomplete="given-name" aria-label="First name (optional)">
+              <input type="email" name="email_address" placeholder="email" autocomplete="email" aria-label="Email" required>
+              <input type="hidden" name="tags[]" value="28098772">
+              <button type="submit">Subscribe</button>
+              <span class="nl-status" role="status"></span>
+            </form>
+        </div>
+    </footer>
+    <script>
+              // newsletter: posts to Kit without leaving the page; the tag says where the sign-up came from
+              // (?source=speaking on the address wins over the page's own tag)
+              (function () {
+                var TAGS = {
+                  'kalindifonda': 28098772, 'kalindi-is': 28098774, 'natureventure': 28098775,
+                  'krkreate': 28098776, 'speaking': 28098777, 'signature': 28112327,
+                  'linkedin': 28112332, 'slides': 28112341, 'vibe-coding': 28112345,
+                  'snout': 28112346, 'podcast': 28112348, 'links': 28112349
+                };
+                var source = (new URLSearchParams(location.search).get('source') || '').trim().toLowerCase();
+                document.querySelectorAll('form.nl').forEach(function (form) {
+                  var status = form.querySelector('.nl-status');
+                  var button = form.querySelector('button');
+                  var tag = form.querySelector('[name="tags[]"]');
+                  if (Object.prototype.hasOwnProperty.call(TAGS, source)) tag.value = TAGS[source];
+                  form.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+                    button.disabled = true;
+                    status.textContent = '';
+                    try {
+                      var res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+                      if (!res.ok) throw new Error('Request failed');
+                      var data = await res.json();
+                      if (data.status === 'quarantined' && data.url) { location.href = data.url; return; }
+                      if (data.status !== 'success') throw new Error('Not subscribed');
+                      form.reset();
+                      status.textContent = 'Thank you! Check your inbox to confirm.';
+                    } catch (err) {
+                      status.textContent = 'Something went wrong. Please try again.';
+                    }
+                    button.disabled = false;
+                  });
+                });
+              })();
+            </script>
+
+    <script>
+        // The fish above the headline. Touched, it swims to the right edge of the text and out of sight.
+        // Clicked, it disappears on the spot. Either way it comes back in at the left edge a moment later.
+        (function () {
+            var fish = document.querySelector('.hero-icon');
+            if (!fish) return;
+            var busy = false;
+            function comeBack(leaving, wait) {
+                setTimeout(function () {
+                    fish.classList.replace(leaving, 'left');
+                    fish.offsetWidth;   // makes the browser place it on the left before it starts back
+                    fish.classList.remove('left');
+                    setTimeout(function () { busy = false; }, 5200);
+                }, wait);
+            }
+            fish.addEventListener('mouseenter', function () {
+                if (busy) return;
+                busy = true;
+                fish.style.setProperty('--swim', fish.parentElement.offsetWidth + 'px');
+                fish.classList.add('away');
+                comeBack('away', 5600);
+            });
+            fish.addEventListener('click', function () {
+                if (fish.classList.contains('gone')) return;
+                busy = true;
+                fish.classList.add('gone');
+                fish.classList.remove('away');
+                comeBack('gone', 2500);
+            });
+        })();
+    </script>
+    <script src="particles.js" defer></script>
 </body>
 
 </html>
